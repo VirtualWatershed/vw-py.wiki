@@ -2,9 +2,48 @@
 
 Welcome to the WC-WAVE Adaptors wiki! For now this is mainly a guide for contributing to the project. However, feel free to add new pages as you see fit.
 
+## Installation instructions
+
+### Non-python Prerequisites
+
+First there are some non-python requirements to install: [HDF5](https://www.hdfgroup.org/HDF5/) and [NetCDF](http://www.unidata.ucar.edu/software/netcdf/).
+
+On Debian/Ubuntu, you need libhdf5-serial-dev and libnetcdf-dev:
+
+```
+sudo apt-get install libhdf5-serial-dev libnetcdf-dev
+```
+
+Do not install `libhdf5-dev`! 
+
+On OSX, [get Homebrew if you don't have it](http://brew.sh/), then
+
+```
+brew install hdf5 netcdf
+```
+
+### Python Requirements
+
+For this you must have [pip]() installed.  To see if you have pip installed, type `which pip` at the command line.  If it shows you where `pip` is located, then you have it.  If not, use `apt-get` if you're using Debian/Ubuntu.  If you're on OS X, use Homebrew to install a newer version of Python which comes with `pip` and you'll need anyway (`brew install python`).
+
+Once you're sure you have pip installed, install the Python requirements by running
+
+```
+pip install -r requirements.txt
+```
+
+If you'd like to keep these requirements separate from the rest of the Python packages on your system, consider using a [virtual environment](https://virtualenv.readthedocs.org/en/latest/).
+
+## Notes on Usage
+
+### CASiMiR and DFLOW coupling project
+
+
+## Contributing
+
 ### A note on prerequisites
 
-If you aren't familiar with Github and git version control, please work through some beginner guides from ["Good Resources for Learning Git and Github"](https://help.github.com/articles/good-resources-for-learning-git-and-github/). Our project is mainly written in Python. C/C++ and D are also an acceptable languages for development because they can be easily integrated with Python. 
+If you aren't familiar with Github and git version control, please work through some beginner guides from ["Good Resources for Learning Git and Github"](https://help.github.com/articles/good-resources-for-learning-git-and-github/). Our project is mainly written in Python.
 
 For documentation, we use [Sphinx](http://sphinx-doc.org/index.html). For a quick introduction, see [First Steps with Sphinx](http://sphinx-doc.org/tutorial.html). Sphinx uses ReStructured Text as its base markup language and extends this with powerful and flexible auto-documentation tools.
 
