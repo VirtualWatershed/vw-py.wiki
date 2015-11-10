@@ -4,6 +4,15 @@ Welcome to the WC-WAVE Adaptors wiki! For now this is mainly a guide for contrib
 
 ## Installation instructions
 
+The very first step is to clone the vw-py repository 
+
+```
+git clone https://github.com/VirtualWatershed/vw-py.git
+```
+
+Next, install some dependencies...
+
+
 ### Non-python Prerequisites
 
 First there are some non-python requirements to install: [HDF5](https://www.hdfgroup.org/HDF5/) and [NetCDF](http://www.unidata.ucar.edu/software/netcdf/).
@@ -24,7 +33,7 @@ brew install hdf5 netcdf
 
 ### Python Requirements
 
-For this you must have [pip]() installed.  To see if you have pip installed, type `which pip` at the command line.  If it shows you where `pip` is located, then you have it.  If not, use `apt-get` if you're using Debian/Ubuntu.  If you're on OS X, use Homebrew to install a newer version of Python which comes with `pip` and you'll need anyway (`brew install python`).
+For this you must have [pip](https://pip.readthedocs.org/en/stable/) installed.  To see if you have pip installed, type `which pip` at the command line.  If it shows you where `pip` is located, then you have it.  If not, use `apt-get` if you're using Debian/Ubuntu.  If you're on OS X, use Homebrew to install a newer version of Python which comes with `pip` and you'll need anyway (`brew install python`).
 
 Once you're sure you have pip installed, install the Python requirements by running
 
@@ -38,6 +47,7 @@ If you'd like to keep these requirements separate from the rest of the Python pa
 
 ### CASiMiR and DFLOW coupling project
 
+Please download and use the [DFLOW/CASiMiR User Guide](https://github.com/VirtualWatershed/vw-py/raw/master/doc/dflow_cas_userguide/build/latex/VWCASiMiRDFLOWCoupling.pdf).
 
 ## Contributing
 
